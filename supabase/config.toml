@@ -1,0 +1,4 @@
+project_id = "eejrseiuxbymcjzrwdrm"
+
+[functions.register-shpikelgram]
+verify_jwt = false
